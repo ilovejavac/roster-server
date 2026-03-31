@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: @artifactId@
+  profiles:
+    include: lib
+    active: dev
+server:
+  servlet:
+    context-path: /roster
+  port: 6081
